@@ -5,6 +5,12 @@
       "icon": "&#x1F50B;",
       "description": "Solar, battery and grid history with Amber buy and sell prices, daily cost and export earnings",
       "url": "/solar/"
+    },
+    {
+      "name": "AstroBrain",
+      "icon": "&#x1F52D;",
+      "description": "Tonight's sky: what to point the telescopes at from Terry Hills or Newport, with cloud forecast and observation log",
+      "url": "https://astrobrain.commonsense.com.au/"
     }
   ],
   "trading": [
