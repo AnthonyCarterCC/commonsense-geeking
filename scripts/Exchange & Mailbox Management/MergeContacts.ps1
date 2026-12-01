@@ -41,7 +41,7 @@ function Refresh-XeroToken {
     Set-Content -Path $BackupFile -Value $OldToken -Encoding ASCII
 
     $ClientID     = "4307454F378E44DFAFD1B333C556419C"
-    $ClientSecret = "C6cpPlG1zGho-FhlkSjzuwqGijvAYNJgo_x7cRpPd4p0pYlq"
+    $ClientSecret = $env:XERO_CLIENT_SECRET  # set outside the script; never commit it
 
     $Body = @{
         grant_type    = "refresh_token"

@@ -25,7 +25,7 @@ Set-Content -Path $BackupFile -Value $RefreshToken -Encoding ASCII
 Write-Host "Backup created."
 
 $ClientID     = "4307454F378E44DFAFD1B333C556419C"
-$ClientSecret = "C6cpPlG1zGho-FhlkSjzuwqGijvAYNJgo_x7cRpPd4p0pYlq"
+$ClientSecret = $env:XERO_CLIENT_SECRET  # set outside the script; never commit it
 
 Write-Host "Refreshing token..."
 

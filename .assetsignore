@@ -1,0 +1,17 @@
+# Files Cloudflare must NOT serve as website files
+.git
+.gitignore
+.wrangler
+scripts/
+worker/
+*.pfx
+*.p12
+*.pem
+*.key
+*.cer
+*.zip
+*.csv
+*.ps1
+*.env
+.env*
+.dev.vars*

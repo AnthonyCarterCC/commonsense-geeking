@@ -1,0 +1,15 @@
+# Never commit keys, certificates, backups or logs
+*.pfx
+*.p12
+*.pem
+*.key
+*.cer
+*.zip
+zi??????
+*.csv
+*.log
+.env
+.env.*
+.dev.vars*
+.wrangler/
+node_modules/
