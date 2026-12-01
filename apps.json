@@ -27,6 +27,12 @@
       "url": "https://wheeltrader.commonsense.com.au/"
     },
     {
+      "name": "Option Flow",
+      "icon": "&#x1F30A;",
+      "description": "Option flow from MidwayTrades",
+      "url": "https://anthony.optionflow.midwaytrades.com/"
+    },
+    {
       "name": "Sheridan Dashboard v3",
       "icon": "&#x1F3AF;",
       "description": "Trading strategy monitoring and Discord signal tracking",
