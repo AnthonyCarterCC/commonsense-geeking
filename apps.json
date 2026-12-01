@@ -21,6 +21,12 @@
       "url": "https://spxtrader.commonsense.com.au/"
     },
     {
+      "name": "Wheel Trader",
+      "icon": "&#x1F6DE;",
+      "description": "Screens stocks for selling 20-delta calls against shares or an 80-delta call",
+      "url": "https://wheeltrader.commonsense.com.au/"
+    },
+    {
       "name": "Sheridan Dashboard v3",
       "icon": "&#x1F3AF;",
       "description": "Trading strategy monitoring and Discord signal tracking",
